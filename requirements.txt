@@ -1,0 +1,7 @@
+pandas
+sqlalchemy
+pymysql
+statsmodels
+matplotlib
+scipy
+openpyxl
